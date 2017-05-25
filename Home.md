@@ -1,0 +1,9 @@
+# Castle Defense Wiki  
+
+
+Castle Defense is a wave based game that involves friendly units battling against enemies for control over the board. In order to progress in the game, all enemies must be eliminated, and the enemies must not reach the other side of the screen.
+
+Friendly Unit Info: [[Link|friendlies]]
+
+Enemy Unit Info: [[Link|enemies]]
+
