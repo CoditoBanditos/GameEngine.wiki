@@ -23,13 +23,13 @@ Infantry is a powerful unit best suited to attacking multiple enemies or tanking
     Cost: $200
 
 ## Knight
-The Knight is the fastest unit you have at your disposal, capable of crushing multiple enemies in a row. However, its speed is also its largest weakness, and the unit can easily outrun the spawn rate of the enemy, and be you'll be stuck letting it cool down.
+The Knight is the fastest unit you have at your disposal, capable of crushing multiple enemies in a row. However, its speed is also its largest weakness, and the unit can easily outrun the spawn rate of the enemy, and be you'll be stuck letting it cool down. Due to the high alpha damage, its effective at destroying isolated units, but it struggles dealing with massed enemies.
 
     Health: 12
     Damage: 4
     Speed: 3
     Range: 1
-    Attack Delay: 1 Second
+    Attack Delay: 3 Seconds
     Spawning Cooldown: 20 Seconds
     Cost: $350
 
