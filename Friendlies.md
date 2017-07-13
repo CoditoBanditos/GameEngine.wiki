@@ -33,13 +33,13 @@ The Knight is the fastest unit you have at your disposal, capable of crushing mu
     Spawning Cooldown: 20 Seconds
     Cost: $350
 
-## Catapult
-Catapults are extremely capable ranged fighters which fling a 90kg projectile over a large distance. While inferior to the Trebuchet, the Catapult will deal massive damage to any enemy units in its path. However, the weapon takes a long time to reload, and is extremely vulnerable when reloading projectiles. This unit is best used as support for other friendlies, rather than as a stand-alone defense.
+## Crossbowman
+The Crowwbowman is an excellent second-line fighter capable of firing a large amount of arrows downrange at enemies from a distance. While their low health pool makes them susceptible to direct attacks, their long range is able to offset this. Additionally, their range allows them to fire from behind defenses, which protects the unit from damage.
 
-    Health: 10
-    Damage: 7
+    Health: 6
+    Damage: 2
     Speed: 1
-    Range: 100
-    Attack Delay: 20 Seconds
+    Range: 20
+    Attack Delay: 3 Seconds
     Spawning Cooldown: 10 Seconds
-    Cost: $1000
+    Cost: $250
