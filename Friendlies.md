@@ -34,7 +34,7 @@ The Knight is the fastest unit you have at your disposal, capable of crushing mu
     Cost: $350
 
 ## Crossbowman
-The Crowwbowman is an excellent second-line fighter capable of firing a large amount of arrows downrange at enemies from a distance. While their low health pool makes them susceptible to direct attacks, their long range is able to offset this. Additionally, their range allows them to fire from behind defenses, which protects the unit from damage.
+The Crossbowman is an excellent second-line fighter capable of firing a large amount of arrows downrange at enemies from a distance. While their low health pool makes them susceptible to direct attacks, their long range is able to offset this. Additionally, their range allows them to fire from behind defenses, which protects the unit from damage.
 
     Health: 6
     Damage: 2
