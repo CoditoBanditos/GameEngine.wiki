@@ -7,5 +7,7 @@ Basic Game Strategy: [[Link|strategy]]
 
 Friendly Unit Info: [[Link|friendlies]]
 
+Turret Info: [[Link|defenses]]
+
 Enemy Unit Info: [[Link|enemies]]
 
