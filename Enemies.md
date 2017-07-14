@@ -39,3 +39,13 @@ The Cavalry excels in destroying lightly armored units, and in sneaking through 
     Range: 2
     Attack Delay: 1 Second
     First Seen: Wave 7
+
+## Assassin
+The Assassin is a master of disguise, capable of jumping between rows to avoid incoming units. When he spots approaching units, he will jump to an adjacent row and continue his advance, effectively dodging the troops. However, his low health pool makes him susceptible to armored units such as the Knight or Infantry.
+
+    Health: 6
+    Damage: 1
+    Speed: 2
+    Range: 1
+    Attack Delay: 1/2 Second
+    First Seen: Wave 9
